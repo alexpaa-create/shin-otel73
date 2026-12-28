@@ -1,0 +1,16 @@
+# Never publish secrets or local runtime files from the landing folder.
+.env
+.env.*
+!.env.example
+*.log
+*.log.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+.DS_Store
+Thumbs.db
